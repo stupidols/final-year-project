@@ -1,0 +1,22 @@
+/*login page*/
+.navbar-container {
+    width: 80%;
+    margin: 0 auto;
+}
+
+.navbar {
+    background-color: #283441; /* Change this to your preferred color */
+}
+
+.navbar-brand {
+    color: #d82525; /* Change this to your preferred color */
+    font-size: 1.5em; /* Adjust the size as needed */
+}
+
+.nav-link {
+    color: #333; /* Change this to your preferred color */
+}
+
+.navbar-item{
+    text-align: right;
+}
